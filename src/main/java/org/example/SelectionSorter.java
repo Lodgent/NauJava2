@@ -3,6 +3,15 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class SelectionSorter {
+    public static void main(String[] args) {
+        // 2 задание
+        System.out.println("Задание №2");
+        SelectionSorter sorter = new SelectionSorter();
+        List<Double> randomList = sorter.generateRandomList(10);
+        sorter.printList(randomList, "Исходный список");
+        sorter.selectionSort(randomList);
+        sorter.printList(randomList, "Отсортированный список");
+    }
 
     public List<Double> generateRandomList(int size) {
         List<Double> list = new ArrayList<>();

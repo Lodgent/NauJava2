@@ -2,6 +2,14 @@ package org.example;
 import java.util.Arrays;
 
 public class ArrayProcessor {
+    public static void main(String[] args) {
+        // 1 задание
+        System.out.println("Задание №1");
+        var processor = new ArrayProcessor();
+        var numArray = processor.generateRandomArray(10, -10, 25);
+        processor.printArray(numArray);
+        processor.printResult(processor.findLastPositive(numArray));
+    }
 
     public int[] generateRandomArray(int size, int min, int max) {
         int[] array = new int[size];
