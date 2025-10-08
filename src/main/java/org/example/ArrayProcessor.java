@@ -6,7 +6,7 @@ public class ArrayProcessor {
     public int[] generateRandomArray(int size, int min, int max) {
         int[] array = new int[size];
         for (int i = 0; i < size; i++) {
-            array[i] = (int) (Math.random() * (max+min)) + min; // числа от -10 до 10
+            array[i] = (int) (Math.random() * (max + (Math.abs(min)))) + min; // числа от -10 до 10
         }
         return array;
     }
